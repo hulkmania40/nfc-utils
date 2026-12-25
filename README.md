@@ -1,4 +1,4 @@
-# Room Password
+# WiFi Details
 
 Set `ROOM_PASSWORD` in `.env.local`:
 
