@@ -1,21 +1,12 @@
-# Next.js template
+# Room Password
 
-This is a Next.js template with shadcn/ui.
+Set `ROOM_PASSWORD` in `.env.local`:
 
-## Adding components
-
-To add components to your app, run the following command:
-
-```bash
-npx shadcn@latest add button
+```env
+ROOM_PASSWORD=your-password
 ```
 
-This will place the ui components in the `components` directory.
+Start the app with `bun dev`, then point your NFC tag to its HTTPS URL.
 
-## Using components
-
-To use the components in your app, import them as follows:
-
-```tsx
-import { Button } from "@/components/ui/button";
-```
+Anyone who can open that URL can see and copy the password, so only use this
+for a password you are comfortable sharing with everyone who can access it.
